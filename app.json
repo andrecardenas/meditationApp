@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Calm Moments",
+    "slug": "calm-moments",
+    "version": "1.0.0",
+    "scheme": "calmmoments",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.andrecardenas.calmmoments"
+    },
+    "android": {
+      "package": "com.andrecardenas.calmmoments",
+      "versionCode": 1
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-notifications"
+    ]
+  }
+}
